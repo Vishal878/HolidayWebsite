@@ -69,6 +69,7 @@ app.get("/", (req, res) => {
   res.redirect("/listings");
 });
 
+app.set("trust proxy", 1);
 app.use(session(sessionOptions));
 app.use(flash());
 
